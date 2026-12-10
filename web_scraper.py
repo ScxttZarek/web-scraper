@@ -30,8 +30,12 @@ def scrape_page(page: int) -> List[Quote]:
     soup = BeautifulSoup(response.text, "html.parser")
     quotes = []
     for div in soup.select("div.quote"):
-        text = div.select_one("span.text").get_text(strip=True)
-        author = div.select_one("small.author").get_text(strip=True)
+        text_node = div.select_one("span.text")
+        author_node = div.select_one("small.author")
+        if text_node is None or author_node is None:
+            continue
+        text = text_node.get_text(strip=True)
+        author = author_node.get_text(strip=True)
         tags = [a.get_text(strip=True) for a in div.select("div.tags a.tag")]
         quotes.append(Quote(text=text, author=author, tags=tags))
     return quotes

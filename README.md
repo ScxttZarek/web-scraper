@@ -10,7 +10,7 @@
 [![Requests](https://img.shields.io/badge/Requests-2.32.3-green)](https://requests.readthedocs.io/)
 [![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4.12.3-yellow)](https://www.crummy.com/software/BeautifulSoup/)
 
-[Portfólio de OHenrique](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/web-scraper)
+[Portfólio de ScxttZarek](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/web-scraper)
 
 </div>
 
@@ -45,4 +45,4 @@ MIT
 
 ---
 
-<div align="center">Projeto de <a href="https://github.com/ScxttZarek">OHenrique / ScxttZarek</a></div>
+<div align="center">Projeto de <a href="https://github.com/ScxttZarek">ScxttZarek</a></div>

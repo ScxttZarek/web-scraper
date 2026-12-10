@@ -39,6 +39,12 @@ Raspando página 3...
 Salvas 30 citações em quotes.db
 ```
 
+## 💾 Dados coletados
+
+O argumento `--db` indica o arquivo SQLite de destino. Caso ele não exista, o script cria a tabela de citações automaticamente. As novas citações são acrescentadas às anteriores; executar o scraper novamente sobre as mesmas páginas pode gerar duplicatas.
+
+Para uma coleta independente, use outro nome de banco de dados, como `quotes_teste.db`. Não envie bancos que contenham dados privados ao GitHub. O exemplo de código trata erros de requisição e ignora citações incompletas, mas não foi projetado para sites que exigem login.
+
 ## 📄 Licença
 
 MIT
